@@ -1,6 +1,5 @@
 ## Nochex Installation Instructions
-#### IMPORTANT - Customers are always recommended to back up their code before making any significant changes, such as
-the ones detailed in this document.
+#### IMPORTANT - Customers are always recommended to back up their code before making any significant changesto their website.
 
 1. Firstly make sure you have downloaded the latest module files
 
